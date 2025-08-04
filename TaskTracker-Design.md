@@ -1,7 +1,7 @@
 # TaskTracker
 
 ## Overview
-TaskTracker is a simple team-based to-do list mobile application for Android. It uses Room database for persistence, LiveData for UI updates, and includes basic authentication and admin features. This document outlines the finalized, reduced-scope plan for implementation by a junior development team.
+TaskTracker is a simple team-based to-do list mobile application for Android. It uses Room database for persistence, LiveData for UI updates, and includes basic authentication and admin features.
 
 ---
 ## Team Members
