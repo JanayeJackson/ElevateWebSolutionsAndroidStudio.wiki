@@ -35,6 +35,44 @@ TaskTracker is a simple team-based to-do list mobile application for Android. It
 - Intent factory pattern
 
 ---
+## Timeline
+```mermaid
+gantt
+    title All Tasks for Elevate Web Solutions Android App
+    dateFormat  YYYY-MM-DD
+    axisFormat  %b %d
+
+    section M1
+    Isaiah_Create Task Entity and DAO: Create Task Entity and DAO, 2025-08-01, 2025-08-06
+    Janaye_Add Room Dependencies and Configure B...: Add Room Dependencies and Configure B..., 2025-08-01, 2025-08-06
+    Savannah_Create User Entity with Admin Flag: Create User Entity with Admin Flag, 2025-08-01, 2025-08-06
+    Savannah_Define AppDatabase Class with Room An...: Define AppDatabase Class with Room An..., 2025-08-01, 2025-08-06
+    Xavier_Implement Singleton Pattern for AppDa...: Implement Singleton Pattern for AppDa..., 2025-08-01, 2025-08-06
+    section M2
+    Isaiah_Build RecyclerView Adapter and ViewHo...: Build RecyclerView Adapter and ViewHo..., 2025-08-06, 2025-08-11
+    Isaiah_Create EditTaskActivity: Create EditTaskActivity, 2025-08-06, 2025-08-11
+    Isaiah_Add Navigation Button in TaskListActi...: Add Navigation Button in TaskListActi..., 2025-08-06, 2025-08-11
+    Janaye_Implement LandingActivity (User + Adm...: Implement LandingActivity (User + Adm..., 2025-08-06, 2025-08-11
+    Janaye_Document Intent Factory Pattern for A...: Document Intent Factory Pattern for A..., 2025-08-06, 2025-08-11
+    Janaye_Create SettingsActivity (Admin-only): Create SettingsActivity (Admin-only), 2025-08-06, 2025-08-11
+    Janaye_Refactor LandingActivity Layout for R...: Refactor LandingActivity Layout for R..., 2025-08-06, 2025-08-11
+    Savannah_Implement LoginActivity with Room Aut...: Implement LoginActivity with Room Aut..., 2025-08-06, 2025-08-11
+    Savannah_Create AddTaskActivity for Creating N...: Create AddTaskActivity for Creating N..., 2025-08-06, 2025-08-11
+    Xavier_Inflate RecyclerView Layout in Activity: Inflate RecyclerView Layout in Activity, 2025-08-06, 2025-08-11
+    Xavier_Implement ViewModel + LiveData for Ta...: Implement ViewModel + LiveData for Ta..., 2025-08-06, 2025-08-11
+    Xavier_Implement Search or Filter Function i...: Implement Search or Filter Function i..., 2025-08-06, 2025-08-11
+    section M3
+    Isaiah_Create RecyclerView Navigation Test: Create RecyclerView Navigation Test, 2025-08-10, 2025-08-15
+    Isaiah_Write RecyclerView Adapter Test: Write RecyclerView Adapter Test, 2025-08-10, 2025-08-15
+    Janaye_Write DAO Test Task entity CRUD: Write DAO Test Task entity CRUD, 2025-08-10, 2025-08-15
+    Janaye_Write Integration Test for Admin-Only...: Write Integration Test for Admin-Only..., 2025-08-10, 2025-08-15
+    Savannah_Create Database Test Insert + Delete...: Create Database Test Insert + Delete..., 2025-08-10, 2025-08-15
+    Savannah_Write ViewModel Test User login logic: Write ViewModel Test User login logic, 2025-08-10, 2025-08-15
+    Xavier_Write LiveData/ViewModel Test for Tas...: Write LiveData/ViewModel Test for Tas..., 2025-08-10, 2025-08-15
+    Xavier_Write Intent Factory Test for Setting...: Write Intent Factory Test for Setting..., 2025-08-10, 2025-08-15
+```
+
+---
 ## Database Entities
 ### User
 - `userId`: Int (Primary Key)
