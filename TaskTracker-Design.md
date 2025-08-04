@@ -190,89 +190,109 @@ erDiagram
 1. Write LiveData/ViewModel Test for Task List updates
 2. Write Intent Factory Test for SettingsActivity launch
 
-## Task Breakdown by Team Member
+## Task Breakdown by Team Member (Likely to change)
 
 ### Janaye J
 - **Add Room Dependencies and Configure Build Files**  
-  _Milestone_: M1: Project Setup  
+  _Milestone_: M1  
   _Rubric Component_: Room DB Setup_
 
 - **Implement LandingActivity (User + Admin Views)**  
-  _Milestone_: M2: UI + Navigation & Logic  
+  _Milestone_: M2  
   _Rubric Component_: Activity Design + Admin Logic_
 
 - **Document Intent Factory Pattern for Activities**  
-  _Milestone_: M2: UI + Navigation & Logic  
+  _Milestone_: M2  
   _Rubric Component_: Code Design Pattern_
 
 - **Write DAO Test: Task entity CRUD**  
-  _Milestone_: M3: Testing, Final Polish & Video  
+  _Milestone_: M3  
   _Rubric Component_: Unit Testing_
 
 - **Create SettingsActivity (Admin-only)**  
-  _Milestone_: M2: UI + Navigation & Logic  
+  _Milestone_: M2  
   _Rubric Component_: Admin Functionality_
+
+- **Write Integration Test for Admin-Only Access to SettingsActivity**  
+  _Milestone_: M3  
+  _Rubric Component_: Admin Access Validation_
+
+- **Refactor LandingActivity Layout for Role-Based UI Separation**  
+  _Milestone_: M2  
+  _Rubric Component_: UI + Layout Logic_
 
 ### Savannah K
 - **Create User Entity with Admin Flag**  
-  _Milestone_: M1: Project Setup  
+  _Milestone_: M1  
   _Rubric Component_: Room Entity Definition_
 
 - **Implement LoginActivity with Room Authentication**  
-  _Milestone_: M2: UI + Navigation & Logic  
+  _Milestone_: M2  
   _Rubric Component_: Login Feature_
 
 - **Create Database Test: Insert + Delete User**  
-  _Milestone_: M3: Testing, Final Polish & Video  
+  _Milestone_: M3  
   _Rubric Component_: Unit Testing_
 
 - **Define AppDatabase Class with Room Annotations**  
-  _Milestone_: M1: Project Setup  
+  _Milestone_: M1  
   _Rubric Component_: Room DB Setup_
 
 - **Write ViewModel Test: User login logic**  
-  _Milestone_: M3: Testing, Final Polish & Video  
+  _Milestone_: M3  
   _Rubric Component_: Unit Testing_
+
+- **Create AddTaskActivity for Creating New Tasks**  
+  _Milestone_: M2  
+  _Rubric Component_: Create Task Feature_
 
 ### Isaiah S
 - **Create Task Entity and DAO**  
-  _Milestone_: M1: Project Setup  
+  _Milestone_: M1  
   _Rubric Component_: Room Entity and DAO_
 
 - **Build RecyclerView Adapter and ViewHolder for Tasks**  
-  _Milestone_: M2: UI + Navigation & Logic  
+  _Milestone_: M2  
   _Rubric Component_: RecyclerView Functionality_
 
 - **Create RecyclerView Navigation Test**  
-  _Milestone_: M3: Testing, Final Polish & Video  
+  _Milestone_: M3  
   _Rubric Component_: Navigation Testing_
 
 - **Write RecyclerView Adapter Test**  
-  _Milestone_: M3: Testing, Final Polish & Video  
+  _Milestone_: M3  
   _Rubric Component_: UI Component Testing_
 
 - **Create EditTaskActivity**  
-  _Milestone_: M2: UI + Navigation & Logic  
+  _Milestone_: M2  
   _Rubric Component_: Activity to Edit Tasks_
+
+- **Add Navigation Button in TaskListActivity to Launch AddTaskActivity**  
+  _Milestone_: M2  
+  _Rubric Component_: Navigation Integration_
 
 ### Xavier M
 - **Implement Singleton Pattern for AppDatabase Access**  
-  _Milestone_: M1: Project Setup  
+  _Milestone_: M1  
   _Rubric Component_: Singleton Architecture_
 
 - **Inflate RecyclerView Layout in Activity**  
-  _Milestone_: M2: UI + Navigation & Logic  
+  _Milestone_: M2  
   _Rubric Component_: Layout + ViewHolder Integration_
 
 - **Implement ViewModel + LiveData for Task List**  
-  _Milestone_: M2: UI + Navigation & Logic  
+  _Milestone_: M2  
   _Rubric Component_: MVVM Integration_
 
 - **Write LiveData/ViewModel Test for Task List updates**  
-  _Milestone_: M3: Testing, Final Polish & Video  
+  _Milestone_: M3  
   _Rubric Component_: LiveData Testing_
 
 - **Write Intent Factory Test for SettingsActivity launch**  
-  _Milestone_: M3: Testing, Final Polish & Video  
+  _Milestone_: M3  
   _Rubric Component_: Intent Factory Testing_
+
+- **Implement Search or Filter Function in TaskListActivity**  
+  _Milestone_: M2  
+  _Rubric Component_: Filter/Search Feature_
 
