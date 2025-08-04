@@ -133,7 +133,7 @@ erDiagram
 
 ## Task Breakdown by Team Member
 
-### Janaye Jackson
+### Janaye J
 - **Add Room Dependencies and Configure Build Files**
   - Rubric: Project Setup (Required)
   - Milestone: M1
@@ -144,7 +144,7 @@ erDiagram
   - Rubric: Intent Factory (Optional – 10 pts)
   - Milestone: M3
 
-### Savannah Kestral
+### Savannah K
 - **Create User Entity with Admin Flag**
   - Rubric: Persistence / Room DB (Required)
   - Milestone: M1
@@ -158,7 +158,7 @@ erDiagram
   - Rubric: Persistence (Required)
   - Milestone: M1
 
-### Isaiah Suarez
+### Isaiah S
 - **Create Task Entity and DAO**
   - Rubric: Persistence / Room DB (Required)
   - Milestone: M1
@@ -169,7 +169,7 @@ erDiagram
   - Rubric: Unit Test (Required), Intent Test (Optional – 20 pts)
   - Milestone: M3
 
-### Xavier Mendoza
+### Xavier M
 - **Implement Singleton Pattern for AppDatabase Access**
   - Rubric: Persistence / Room Singleton Setup (Required)
   - Milestone: M1
