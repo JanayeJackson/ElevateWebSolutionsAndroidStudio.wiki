@@ -72,7 +72,7 @@ TaskTracker is a simple team-based to-do list mobile application for Android. It
 - As a user, I want to log in so I can access my tasks
 - As a user, I want to see a list of my tasks
 - As a user, I want to add, edit, and delete tasks
-- As an admin, I want to access admin-only features
+- As an admin, I want to access admin-only features such as clearing all tasks and managing users
 - As a user, I want the task list to update automatically
 - As a developer, I want to test database and navigation logic
 
