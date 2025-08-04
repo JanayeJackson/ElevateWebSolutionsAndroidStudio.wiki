@@ -137,6 +137,9 @@ erDiagram
 - **Add Room Dependencies and Configure Build Files**
   - Rubric: Project Setup (Required)
   - Milestone: M1
+- **Create User Entity with Admin Flag**
+  - Rubric: Persistence / Room DB (Required)
+  - Milestone: M1
 - **Implement LandingActivity (User + Admin Views)**
   - Rubric: Activities, Admin Landing Page (Required)
   - Milestone: M2
@@ -145,9 +148,7 @@ erDiagram
   - Milestone: M3
 
 ### Savannah K
-- **Create User Entity with Admin Flag**
-  - Rubric: Persistence / Room DB (Required)
-  - Milestone: M1
+
 - **Implement LoginActivity with Room Authentication**
   - Rubric: Login Page (Required), Activities
   - Milestone: M2
