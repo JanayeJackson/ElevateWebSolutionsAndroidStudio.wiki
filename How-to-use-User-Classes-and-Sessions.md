@@ -1,3 +1,4 @@
+(Auto-generated content)
 ## Overview
 This guide explains how to utilize the user authentication system, session management, and user classes when developing task activities and main activity features.
 
